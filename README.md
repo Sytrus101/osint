@@ -1,6 +1,6 @@
 # osint-recon-tool
 
-A modular passive OSINT reconnaissance tool in Python. Give it a domain or an IP
+A passive OSINT reconnaissance tool in Python. Give it a domain or an IP
 and it collects publicly available intelligence from Certificate Transparency
 logs, DNS, Shodan, theHarvester, and WHOIS, then writes a structured JSON +
 Markdown report.
@@ -33,8 +33,8 @@ yourself with a single Nmap SYN.
 ## Install
 
 ```bash
-git clone https://github.com/Sytrus101/osint-recon-tool.git
-cd osint-recon-tool
+git clone https://github.com/Sytrus101/osint.git
+cd osint
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 chmod +x osint_recon.py
